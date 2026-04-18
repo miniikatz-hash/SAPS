@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: "Inter", sans-serif;
+  --font-mono: "Courier New", Courier, monospace;
+  
+  --color-accent: #2D60FF; /* Theme blue */
+  --color-accent-alt: #F4A460; /* Theme warm accent */
+  --color-surface: #141416;
+  --color-ink: #0A0A0B;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-text-dim: #8E9297;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ink text-[#F8F9FA] selection:bg-accent selection:text-white font-sans overflow-x-hidden;
+  }
+}
+
+/* Custom Hide Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0B;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E1E20;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2D60FF;
+}
